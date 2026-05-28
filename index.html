@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Bali | Website Pariwisata</title>
+    <style>
+        /* Reset CSS dasar */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        /* Navbar */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav .logo { font-size: 24px; font-weight: bold; color: #007BFF; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: 600; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://unsplash.com') center/cover; height: 70vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .hero h1 { font-size: 48px; margin-bottom: 10px; }
+        .hero p { font-size: 18px; margin-bottom: 20px; }
+        .hero .btn { padding: 12px 30px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; }
+
+        /* Destinasi Section */
+        .destinasi { padding: 50px 5%; background-color: #f9f9f9; text-align: center; }
+        .destinasi h2 { margin-bottom: 30px; font-size: 32px; color: #333; }
+        .card-container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+        .card { background: white; border-radius: 10px; overflow: hidden; width: 30%; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 20px; text-align: left; }
+        .card-content h3 { margin-bottom: 10px; }
+        .card-content p { font-size: 14px; color: #666; line-height: 1.5; }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .card { width: 45%; }
+        }
+        @media (max-width: 480px) {
+            .card { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Jelajah Bali</div>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Destinasi</a></li>
+            <li><a href="#">Paket Tur</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>Temukan Keindahan Pulau Dewata</h1>
+        <p>Rencanakan liburan impian Anda bersama kami di Bali</p>
+        <a href="#" class="btn">Jelajahi Sekarang</a>
+    </header>
+
+    <!-- Destinasi Populer -->
+    <section class="destinasi">
+        <h2>Destinasi Populer</h2>
+        <div class="card-container">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="https://unsplash.com" alt="Pura Tanah Lot">
+                <div class="card-content">
+                    <h3>Pura Tanah Lot</h3>
+                    <p>Menikmati pemandangan matahari terbenam yang spektakuler dengan latar belakang pura di atas batu karang.</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="https://unsplash.com" alt="Terasering Tegalalang">
+                <div class="card-content">
+                    <h3>Terasering Tegalalang</h3>
+                    <p>Hamparan sawah bertingkat yang menyejukkan mata di kawasan Ubud, cocok untuk pecinta fotografi.</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="https://unsplash.com" alt="Pantai Kuta">
+                <div class="card-content">
+                    <h3>Pantai Kuta</h3>
+                    <p>Pantai paling ikonik di Bali dengan hamparan pasir putih, ombak yang cocok untuk berselancar, dan kehidupan malam.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
